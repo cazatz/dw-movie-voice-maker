@@ -1,0 +1,37 @@
+# Intermediate / test artifacts
+tmp/
+preflight/out/
+
+# Third-party upstream clone (fetch separately, see README.md)
+third_party/
+
+# Dependencies and build output
+node_modules/
+dist/
+dist-dev/
+__pycache__/
+*.pyc
+
+# Local private info memo (never commit)
+LOCAL_PRIVATE_NOTES.md
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Media and model weights
+*.wav
+*.mp3
+*.flac
+*.mp4
+*.mkv
+*.avi
+*.pt
+*.pth
+*.onnx
+*.bin
+*.safetensors
